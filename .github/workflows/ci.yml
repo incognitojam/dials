@@ -90,7 +90,7 @@ jobs:
     if: ${{ !cancelled() && needs.changes.outputs.core != 'false' }}
     runs-on: ubuntu-latest
     container:
-      image: swift:6.4.3-noble
+      image: swift:6.4.4-noble
       # TSan may need personality(ADDR_NO_RANDOMIZE) to reserve its shadow memory.
       options: --security-opt seccomp=unconfined
     steps:
